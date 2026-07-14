@@ -1,5 +1,4 @@
 const COLORS = {
-  primary: 0x5f01d1,
   dark: 0x171717,
   gray: 0xa3a5a8,
   fileBg: 0xf0f0f0,
@@ -62,30 +61,6 @@ class WelcomeScene extends Phaser.Scene {
         color: "#a3a5a8",
       })
       .setOrigin(0.5);
-
-    const buttonWidth = 160;
-    const buttonHeight = 40;
-    const buttonX = width / 2 - buttonWidth / 2;
-    const buttonY = cardY + 210;
-
-    const button = this.add.graphics();
-    button.fillStyle(COLORS.primary, 1);
-    button.fillRoundedRect(buttonX, buttonY, buttonWidth, buttonHeight, 8);
-
-    this.add
-      .text(width / 2, buttonY + buttonHeight / 2, "Open koderAI", {
-        fontFamily: "Arial",
-        fontSize: "14px",
-        fontStyle: "bold",
-        color: "#ffffff",
-      })
-      .setOrigin(0.5);
-
-    const zone = this.add
-      .zone(buttonX, buttonY, buttonWidth, buttonHeight)
-      .setOrigin(0)
-      .setInteractive({ useHandCursor: true });
-    zone.on("pointerup", () => window.open("https://koder.com", "_blank"));
   }
 }
 
